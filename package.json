@@ -1,15 +1,13 @@
 {
   "name": "portfolio",
-  "homepage": "https://Priyeshshrivastav.github.io/My-Portfolio1/",
+  
   "version": "0.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview",
-    "predeploy":"npm run build",
-    "deploy":"gh-pages -d dist"
+    "preview": "vite preview"
 
   },
   "dependencies": {

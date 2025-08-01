@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react'
 import { href } from 'react-router-dom'
-import { cn } from '@/lib/utils'
+import { cn } from '@/lib/Utils'
 import { Menu, X } from 'lucide-react'
 
 
